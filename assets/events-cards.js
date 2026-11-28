@@ -228,6 +228,23 @@
             top.appendChild(tag);
         }
 
+        const presale = event.ui?.card?.presale;
+        let presaleBanner = null;
+        if (presale) {
+            presaleBanner = document.createElement('div');
+            presaleBanner.className = 'event-card-presale';
+
+            const presaleLabel = document.createElement('span');
+            presaleLabel.className = 'event-card-presale-label';
+            presaleLabel.textContent = presale.label || 'PREVENTA FINALIZADA';
+
+            const presaleDetail = document.createElement('span');
+            presaleDetail.className = 'event-card-presale-detail';
+            presaleDetail.textContent = presale.detail || '';
+
+            presaleBanner.append(presaleLabel, presaleDetail);
+        }
+
         const heading = document.createElement('div');
         heading.className = 'event-card-heading';
 
@@ -334,7 +351,10 @@
 
         footer.append(priceRow, button, soldOutNote);
 
-        card.append(top, heading, location, lineupBlock, countdown, counter.wrapper, footer);
+        const cardChildren = [top];
+        if (presaleBanner) cardChildren.push(presaleBanner);
+        cardChildren.push(heading, location, lineupBlock, countdown, counter.wrapper, footer);
+        card.append(...cardChildren);
 
         setupTilt(card);
 

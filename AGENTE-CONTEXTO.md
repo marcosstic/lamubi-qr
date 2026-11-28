@@ -68,7 +68,7 @@ claveInterna: {
         className: 'tu-eres-mala-button',
         infoText: 'ENTRADAS DISPONIBLES PARA TU ERES MALA EN STUFFA',
         countdownTarget: '2026-12-05T21:00:00-04:00',
-        counter: { vendidas: 6, disponibles: 700 },
+        counter: { vendidas: 150, disponibles: 700 },
         card: {
             shortDate: '05 DE DICIEMBRE',
             eyebrow: 'MARACAIBO',
@@ -76,7 +76,11 @@ claveInterna: {
             venue: 'Stuffa · Av. 5 de Julio con Calle 77',
             city: 'Maracaibo',
             priceLabel: '$5',
-            badge: 'PREVENTA',
+            badge: 'ENTRADA GENERAL',
+            presale: {
+                label: 'PREVENTA FINALIZADA',
+                detail: '150 DE 150 ENTRADAS'
+            },
             accent: 'red',
             lineup: [
                 { name: 'VALERO', note: 'Artista invitado' },
@@ -94,6 +98,7 @@ Campos opcionales de `ui.card`:
 
 - `eyebrow`: texto pequeño sobre el título.
 - `title`: título visible si no se quiere usar `nombre`.
+- `presale`: franja de estado con `label` y `detail`; si no existe, no se renderiza.
 - `note` dentro de `lineup`: texto secundario, por ejemplo “Artista invitado”.
 
 ### 3.2 Modos de un evento
@@ -120,7 +125,7 @@ Los contadores de la landing son **manuales y de marketing**. No se calculan des
 Se editan aquí:
 
 ```js
-counter: { vendidas: 6, disponibles: 700 }
+counter: { vendidas: 150, disponibles: 700 }
 ```
 
 Para consultar las ventas reales:
@@ -156,7 +161,7 @@ ORDER BY e.id;
 | 6 | LA MUBI PERREO LAND | 2026-11-14 | $3 | `closed` | Vocas, Valera. BD y tickets conservados. |
 | 7 | LA MUBI POOL NIGHT TRUJILLO | 2026-11-28 | $3 | `active` | Contador 116/700. |
 | 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | 2026-12-12 | $5 | `active` | Contador 166/1500. Acento `coco`. |
-| 9 | TU ERES MALA - STUFFA | 2026-12-05 | $5 | `active` | Contador 67/700. Acento `red`. |
+| 9 | TU ERES MALA - STUFFA | 2026-12-05 | $5 | `active` | Contador 150/700. Franja `PREVENTA FINALIZADA · 150 DE 150 ENTRADAS`. Acento `red`. |
 
 Orden visible actual de la landing:
 

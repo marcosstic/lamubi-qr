@@ -2,7 +2,7 @@
 // Para activar un evento: cambiar ui.mode a 'active' y ajustar dateLabel,
 // buttonLabel, countdownTarget y counter. No hace falta tocar HTML/CSS.
 // Campos opcionales de ui.card: eyebrow, title, venue, city, priceLabel,
-// badge, accent (pink | aqua | coco | red) y lineup.
+// badge, presale, accent (pink | aqua | coco | red) y lineup.
 
 (function () {
     'use strict';
@@ -147,7 +147,7 @@
                 className: 'tu-eres-mala-button',
                 infoText: 'ENTRADAS DISPONIBLES PARA TU ERES MALA EN STUFFA',
                 countdownTarget: '2026-12-05T21:00:00-04:00',
-                counter: { vendidas: 67, disponibles: 700 },
+                counter: { vendidas: 150, disponibles: 700 },
                 card: {
                     shortDate: '05 DE DICIEMBRE',
                     eyebrow: 'MARACAIBO',
@@ -155,7 +155,11 @@
                     venue: 'Stuffa · Av. 5 de Julio con Calle 77',
                     city: 'Maracaibo',
                     priceLabel: '$5',
-                    badge: 'PREVENTA',
+                    badge: 'ENTRADA GENERAL',
+                    presale: {
+                        label: 'PREVENTA FINALIZADA',
+                        detail: '150 DE 150 ENTRADAS'
+                    },
                     accent: 'red',
                     lineup: [
                         { name: 'VALERO', note: 'Artista invitado' },

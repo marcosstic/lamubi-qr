@@ -61,7 +61,8 @@ Documento operativo de los eventos configurados en la landing.
 | Estado | `active` |
 
 - Countdown: `2026-12-05T21:00:00-04:00`.
-- Contador estático de marketing: `67 vendidas de 700 disponibles`.
+- Contador estático de marketing: `150 vendidas de 700 disponibles`.
+- Franja de preventa: `PREVENTA FINALIZADA · 150 DE 150 ENTRADAS`.
 - Botón: `COMPRAR ENTRADA - $5`.
 - Acento visual: `red` (rojo/negro/blanco del flyer).
 - La migración `migrations/20261119_001_add_evento_tu_eres_mala.sql` debe ejecutarse **antes** de publicar la tarjeta.

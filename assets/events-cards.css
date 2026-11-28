@@ -295,6 +295,35 @@
     white-space: nowrap;
 }
 
+.event-card-presale {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    padding: 0.7rem 0.9rem;
+    border-radius: 12px;
+    border: 1px solid rgba(232, 0, 24, 0.45);
+    border-left: 3px solid #e80018;
+    background: linear-gradient(90deg, rgba(232, 0, 24, 0.18), rgba(0, 0, 0, 0.35));
+}
+
+.event-card-presale-label {
+    font-size: 0.66rem;
+    font-weight: 900;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #ff5c68;
+}
+
+.event-card-presale-detail {
+    font-size: 0.64rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.82);
+}
+
 .event-card-heading {
     display: flex;
     flex-direction: column;
