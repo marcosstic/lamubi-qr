@@ -31,6 +31,8 @@ Esta carpeta contiene los cambios de base de datos del proyecto.
 | `20261116_002_rollback.sql` | Restaura el nombre anterior del evento 8. |
 | `20261119_001_add_evento_tu_eres_mala.sql` | Inserta el evento 9: Tu Eres Mala - Stuffa (05/12/2026, Maracaibo). |
 | `20261119_001_rollback.sql` | Revierte solo el evento 9, únicamente si no tiene tickets. |
+| `20261128_001_update_evento_9_precio.sql` | Cambia el precio del evento 9 de $5 a $6. |
+| `20261128_001_rollback.sql` | Restaura el precio del evento 9 a $5. |
 | `consultar-contadores-eventos.sql` | Consulta de solo lectura para actualizar los contadores estáticos. |
 
 ## Cómo ejecutar
@@ -50,7 +52,8 @@ Esta carpeta contiene los cambios de base de datos del proyecto.
 11. Ejecutar `20261116_002_rename_evento_8.sql` para cambiar el nombre del evento 8 a `PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT`.
 12. Confirmar que el evento 8 ya no muestra la "x" en el nombre.
 13. Ejecutar `20261119_001_add_evento_tu_eres_mala.sql` **antes** de publicar la tarjeta de Tu Eres Mala.
-14. Confirmar que el evento 9 existe con fecha 05/12/2026, hora 21:00 y precio $5.
+14. Confirmar que el evento 9 existe con fecha 05/12/2026, hora 21:00 y precio $6.
+15. La migración `20261128_001_update_evento_9_precio.sql` registra el cambio de precio a $6. Ya fue aplicado manualmente; ejecutarla de nuevo es idempotente.
 
 > Las migraciones 003 y 004 son obligatorias antes de desplegar el frontend nuevo. Si el frontend se publica sin ellas, la confirmación y los validadores fallarán al buscar `qr_token` o `public_code`.
 
@@ -72,6 +75,7 @@ Solo si es necesario:
 4. Para el evento 8, ejecutar `20261116_001_rollback.sql`. También se detendrá si ya tiene tickets.
 5. Si solo se quiere restaurar el nombre anterior del evento 8, ejecutar `20261116_002_rollback.sql`.
 6. Para el evento 9, ejecutar `20261119_001_rollback.sql`. También se detendrá si ya tiene tickets.
+7. Para restaurar el precio anterior del evento 9, ejecutar `20261128_001_rollback.sql`.
 
 ## Contadores estáticos
 

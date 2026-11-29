@@ -60,12 +60,12 @@ claveInterna: {
     id: 9,
     nombre: 'TU ERES MALA - STUFFA',
     fecha: '2026-12-05',
-    precioUsd: 5,
+    precioUsd: 6,
     ui: {
         mode: 'active',
         featured: false,
         dateLabel: 'SÁBADO 05 DE DICIEMBRE · MARACAIBO',
-        buttonLabel: 'COMPRAR ENTRADA - $5',
+        buttonLabel: 'COMPRAR ENTRADA - $6',
         className: 'tu-eres-mala-button',
         infoText: 'ENTRADAS DISPONIBLES PARA TU ERES MALA EN STUFFA',
         countdownTarget: '2026-12-05T21:00:00-04:00',
@@ -76,7 +76,7 @@ claveInterna: {
             title: 'TU ERES MALA',
             venue: 'Stuffa · Av. 5 de Julio con Calle 77',
             city: 'Maracaibo',
-            priceLabel: '$5',
+            priceLabel: '$6',
             badge: 'ENTRADA GENERAL',
             presale: {
                 label: 'PREVENTA FINALIZADA',
@@ -162,7 +162,7 @@ ORDER BY e.id;
 | 6 | LA MUBI PERREO LAND | 2026-11-14 | $3 | `closed` | Vocas, Valera. BD y tickets conservados. |
 | 7 | LA MUBI POOL NIGHT TRUJILLO | 2026-11-28 | $3 | `info` | Contador 116/700. Venta online desactivada: modal “ENTRADAS DISPONIBLES SOLO EN PUERTA”. |
 | 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | 2026-12-12 | $5 | `active` | Contador 166/1500. Acento `coco`. |
-| 9 | TU ERES MALA - STUFFA | 2026-12-05 | $5 | `active` | Contador 150/700. Franja `PREVENTA FINALIZADA · 150 DE 150 ENTRADAS`. Acento `red`. |
+| 9 | TU ERES MALA - STUFFA | 2026-12-05 | $6 | `active` | Contador 150/700. Franja `PREVENTA FINALIZADA · 150 DE 150 ENTRADAS`. Acento `red`. |
 
 Orden visible actual de la landing:
 

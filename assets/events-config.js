@@ -138,12 +138,12 @@
             id: 9,
             nombre: 'TU ERES MALA - STUFFA',
             fecha: '2026-12-05',
-            precioUsd: 5,
+            precioUsd: 6,
             ui: {
                 mode: 'active',
                 featured: false,
                 dateLabel: 'SÁBADO 05 DE DICIEMBRE · MARACAIBO',
-                buttonLabel: 'COMPRAR ENTRADA - $5',
+                buttonLabel: 'COMPRAR ENTRADA - $6',
                 className: 'tu-eres-mala-button',
                 infoText: 'ENTRADAS DISPONIBLES PARA TU ERES MALA EN STUFFA',
                 countdownTarget: '2026-12-05T21:00:00-04:00',
@@ -154,7 +154,7 @@
                     title: 'TU ERES MALA',
                     venue: 'Stuffa · Av. 5 de Julio con Calle 77',
                     city: 'Maracaibo',
-                    priceLabel: '$5',
+                    priceLabel: '$6',
                     badge: 'ENTRADA GENERAL',
                     presale: {
                         label: 'PREVENTA FINALIZADA',
