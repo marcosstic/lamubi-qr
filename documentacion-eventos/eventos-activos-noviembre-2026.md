@@ -37,11 +37,12 @@ Documento operativo de los eventos configurados en la landing.
 | Precio | $3 preventa |
 | Capacidad | 700 |
 | DJs | Abrahan, Troco y Yeibeat |
-| Estado | `active` |
+| Estado | `info` (venta online desactivada) |
 
 - Countdown: `2026-11-28T21:00:00-04:00`.
 - Contador estático de marketing: `116 vendidas de 700 disponibles`.
-- Botón: `COMPRAR ENTRADA - $3`.
+- Botón: `ENTRADAS SOLO EN PUERTA`.
+- Al hacer clic muestra el modal: `ENTRADAS DISPONIBLES SOLO EN PUERTA`.
 - El ticket 1325, ya aprobado antes del cambio, conserva su monto original de $5.
 
 ---

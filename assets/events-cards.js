@@ -31,6 +31,12 @@
 
     function goToPurchase(eventId) {
         try {
+            window.LAMUBI_CHECKOUT?.start(eventId);
+        } catch (error) {
+            // Si el guard no está disponible, el flujo legacy sigue funcionando.
+        }
+
+        try {
             localStorage.setItem('lamubi-evento-id', String(eventId));
         } catch (error) {
             // Si localStorage no está disponible, la navegación igual funciona.
@@ -60,6 +66,120 @@
             </svg>
         `;
         return icon;
+    }
+
+    let noticeModal = null;
+    let noticeLastFocus = null;
+
+    function getFocusableElements(container) {
+        return Array.from(container.querySelectorAll(
+            'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+        )).filter((element) => !element.disabled && element.offsetParent !== null);
+    }
+
+    function closeNoticeModal() {
+        if (!noticeModal) return;
+
+        noticeModal.classList.remove('is-open');
+        document.body.classList.remove('event-notice-open');
+
+        if (noticeLastFocus && typeof noticeLastFocus.focus === 'function') {
+            noticeLastFocus.focus();
+        }
+        noticeLastFocus = null;
+    }
+
+    function handleNoticeKeydown(event) {
+        if (!noticeModal || !noticeModal.classList.contains('is-open')) return;
+
+        if (event.key === 'Escape') {
+            event.preventDefault();
+            closeNoticeModal();
+            return;
+        }
+
+        if (event.key !== 'Tab') return;
+
+        const focusable = getFocusableElements(noticeModal);
+        if (focusable.length === 0) return;
+
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+
+        if (event.shiftKey && document.activeElement === first) {
+            event.preventDefault();
+            last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+            event.preventDefault();
+            first.focus();
+        }
+    }
+
+    function ensureNoticeModal() {
+        if (noticeModal) return noticeModal;
+
+        noticeModal = document.createElement('div');
+        noticeModal.className = 'event-notice-modal';
+        noticeModal.id = 'event-notice-modal';
+        noticeModal.setAttribute('role', 'dialog');
+        noticeModal.setAttribute('aria-modal', 'true');
+        noticeModal.setAttribute('aria-labelledby', 'event-notice-title');
+        noticeModal.setAttribute('aria-describedby', 'event-notice-text');
+
+        const dialog = document.createElement('div');
+        dialog.className = 'event-notice-dialog';
+
+        const close = document.createElement('button');
+        close.type = 'button';
+        close.className = 'event-notice-close';
+        close.setAttribute('aria-label', 'Cerrar');
+        close.textContent = '×';
+
+        const kicker = document.createElement('span');
+        kicker.className = 'event-notice-kicker';
+        kicker.textContent = 'LA MUBI';
+
+        const title = document.createElement('h2');
+        title.className = 'event-notice-title';
+        title.id = 'event-notice-title';
+        title.textContent = 'VENTA ONLINE CERRADA';
+
+        const text = document.createElement('p');
+        text.className = 'event-notice-text';
+        text.id = 'event-notice-text';
+
+        const action = document.createElement('button');
+        action.type = 'button';
+        action.className = 'event-notice-action';
+        action.textContent = 'ENTENDIDO';
+
+        dialog.append(close, kicker, title, text, action);
+        noticeModal.appendChild(dialog);
+        document.body.appendChild(noticeModal);
+
+        close.addEventListener('click', closeNoticeModal);
+        action.addEventListener('click', closeNoticeModal);
+        noticeModal.addEventListener('click', (event) => {
+            if (event.target === noticeModal) closeNoticeModal();
+        });
+        document.addEventListener('keydown', handleNoticeKeydown);
+
+        return noticeModal;
+    }
+
+    function openNoticeModal(message) {
+        const modal = ensureNoticeModal();
+        const text = modal.querySelector('#event-notice-text');
+        if (text) text.textContent = message || 'ENTRADAS DISPONIBLES SOLO EN PUERTA';
+
+        noticeLastFocus = document.activeElement;
+        modal.classList.add('is-open');
+        document.body.classList.add('event-notice-open');
+
+        requestAnimationFrame(() => {
+            const close = modal.querySelector('.event-notice-close');
+            if (close) close.focus();
+        });
     }
 
     function buildCountdown(container, targetIso) {
@@ -322,20 +442,32 @@
 
         priceRow.append(priceLabel, price);
 
+        const isInfo = event.ui?.mode === 'info';
+
         const button = document.createElement('button');
         button.type = 'button';
-        button.className = 'event-card-cta';
-        button.textContent = counter.soldOut
-            ? 'AGOTADO'
-            : (event.ui?.buttonLabel || 'COMPRAR ENTRADA');
+        button.className = `event-card-cta${isInfo ? ' is-info' : ''}`;
+        button.textContent = isInfo
+            ? (event.ui?.buttonLabel || 'VER INFORMACIÓN')
+            : (counter.soldOut
+                ? 'AGOTADO'
+                : (event.ui?.buttonLabel || 'COMPRAR ENTRADA'));
         button.setAttribute(
             'aria-label',
-            counter.soldOut
-                ? `Agotado: ${event.nombre || 'evento'}`
-                : `Comprar entrada para ${event.nombre || 'evento'}`
+            isInfo
+                ? `Ver información de entradas para ${event.nombre || 'evento'}`
+                : (counter.soldOut
+                    ? `Agotado: ${event.nombre || 'evento'}`
+                    : `Comprar entrada para ${event.nombre || 'evento'}`)
         );
 
-        if (counter.soldOut) {
+        if (isInfo) {
+            card.classList.add('is-info');
+            button.addEventListener('click', () => {
+                trackCardClick(event);
+                openNoticeModal(event.ui?.infoText || 'ENTRADAS DISPONIBLES SOLO EN PUERTA');
+            });
+        } else if (counter.soldOut) {
             button.disabled = true;
             card.classList.add('is-soldout');
         } else {
@@ -398,7 +530,10 @@
         if (!container || !window.LAMUBI_EVENTS?.getAll) return;
 
         const events = window.LAMUBI_EVENTS.getAll()
-            .filter((event) => event.ui?.mode === 'active' && event.ui?.card)
+            .filter((event) => (
+                (event.ui?.mode === 'active' || event.ui?.mode === 'info') &&
+                event.ui?.card
+            ))
             .sort((a, b) => {
                 const timeA = getEventTime(a);
                 const timeB = getEventTime(b);

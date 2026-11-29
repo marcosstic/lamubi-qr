@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <script src="assets/checkout-guard.js" data-required-step="event"></script>
     <title>COMPRAR ENTRADA - LA MUBI</title>
     
     <!-- Google Fonts - Montserrat -->
@@ -813,6 +814,7 @@
                 // Guardar evento_id en formData
                 formData.eventoId = eventoId;
                 localStorage.setItem('lamubi-form-data', JSON.stringify(formData));
+                window.LAMUBI_CHECKOUT?.advance('details');
                 
                 // Redirect to payment page
                 window.location.href = 'pago.html';

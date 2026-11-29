@@ -35,6 +35,7 @@ actualizar-ticket.html     Utilidad de actualización de tickets
 config.js                  Configuración de Supabase y utilidades
 assets/events-config.js    Configuración modular de eventos
 assets/events-ui.js        Render de fecha, contador, countdown y botones
+assets/checkout-guard.js   Protección de acceso directo a las páginas del carrito
 admin/                     Login, dashboard, pagos, tickets y configuración
 ```
 

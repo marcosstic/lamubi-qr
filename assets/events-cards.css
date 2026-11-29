@@ -614,6 +614,137 @@
     display: none;
 }
 
+.event-card .event-card-cta.is-info {
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--card-accent);
+    border: 1px solid var(--card-accent);
+    box-shadow: none;
+}
+
+.event-card .event-card-cta.is-info:hover {
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 24px rgba(255, 255, 255, 0.08);
+    filter: none;
+}
+
+.event-card-cta.is-info::after {
+    display: none;
+}
+
+/* Modal informativo de eventos sin venta online */
+.event-notice-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 10060;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+    background: rgba(0, 0, 0, 0.74);
+    backdrop-filter: blur(8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.event-notice-modal.is-open {
+    opacity: 1;
+    visibility: visible;
+}
+
+.event-notice-dialog {
+    position: relative;
+    width: min(92vw, 420px);
+    padding: 2rem 1.75rem 1.75rem;
+    border-radius: 22px;
+    border: 1px solid rgba(244, 60, 184, 0.35);
+    background:
+        linear-gradient(145deg, rgba(187, 17, 117, 0.18), rgba(8, 8, 8, 0.98) 55%),
+        #050505;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.7);
+    text-align: center;
+    transform: translateY(14px) scale(0.98);
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.event-notice-modal.is-open .event-notice-dialog {
+    transform: translateY(0) scale(1);
+}
+
+.event-notice-close {
+    position: absolute;
+    top: 0.7rem;
+    right: 0.7rem;
+    width: 2rem;
+    height: 2rem;
+    border: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.event-notice-close:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: var(--white);
+}
+
+.event-notice-kicker {
+    display: block;
+    font-size: 0.62rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--secondary);
+}
+
+.event-notice-title {
+    margin: 0.55rem 0 0.75rem;
+    font-size: 1.35rem;
+    font-weight: 900;
+    line-height: 1.1;
+    text-transform: uppercase;
+    color: var(--white);
+}
+
+.event-notice-text {
+    margin: 0 0 1.5rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.event-notice-action {
+    width: 100%;
+    border: 0;
+    border-radius: 999px;
+    padding: 0.9rem 1.1rem;
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    color: var(--white);
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.event-notice-action:hover {
+    filter: brightness(1.06);
+}
+
+.event-notice-close:focus-visible,
+.event-notice-action:focus-visible {
+    outline: 2px solid var(--white);
+    outline-offset: 3px;
+}
+
+body.event-notice-open {
+    overflow: hidden;
+}
+
 /* Agotado */
 .event-card.is-soldout {
     border-color: rgba(255, 51, 102, 0.5);
@@ -719,7 +850,9 @@
     .event-countdown-unit,
     .event-card-cta,
     .event-card-cta::after,
-    .event-progress-fill {
+    .event-progress-fill,
+    .event-notice-modal,
+    .event-notice-dialog {
         transition: none !important;
         animation: none !important;
     }

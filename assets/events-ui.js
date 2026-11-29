@@ -119,6 +119,12 @@
 
     function goToPurchase(eventoId) {
         try {
+            window.LAMUBI_CHECKOUT?.start(eventoId);
+        } catch (error) {
+            // Si el guard no está disponible, el flujo legacy sigue funcionando.
+        }
+
+        try {
             localStorage.setItem('lamubi-evento-id', String(eventoId));
         } catch (error) {
             // Si localStorage no está disponible, la navegación igual funciona.

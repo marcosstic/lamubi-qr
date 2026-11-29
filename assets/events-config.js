@@ -110,12 +110,12 @@
             fecha: '2026-11-28',
             precioUsd: 3,
             ui: {
-                mode: 'active',
+                mode: 'info',
                 featured: false,
                 dateLabel: 'SÁBADO 28 DE NOVIEMBRE · TRUJILLO',
-                buttonLabel: 'COMPRAR ENTRADA - $3',
+                buttonLabel: 'ENTRADAS SOLO EN PUERTA',
                 className: 'pool-trujillo-button',
-                infoText: 'ENTRADAS DISPONIBLES PARA LA MUBI POOL NIGHT TRUJILLO',
+                infoText: 'ENTRADAS DISPONIBLES SOLO EN PUERTA',
                 countdownTarget: '2026-11-28T21:00:00-04:00',
                 counter: { vendidas: 116, disponibles: 700 },
                 card: {

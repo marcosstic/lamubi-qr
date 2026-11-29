@@ -32,6 +32,7 @@
 | `assets/events-config.js` | Configuración modular de eventos: fechas, precios, textos, lineup, countdown y contadores. |
 | `assets/events-cards.js` | Renderiza las tarjetas activas, las ordena por fecha, crea countdowns y botones. |
 | `assets/events-cards.css` | Estilos de tarjetas y acentos visuales (`pink`, `aqua`, `coco`, `red`). |
+| `assets/checkout-guard.js` | Protege el acceso directo a `comprar.html`, `pago.html` y `verificacion.html` mediante `sessionStorage`. |
 | `index.html` | Landing, lista fija de próximos eventos y precio mínimo. |
 | `comprar.html` | Formulario del comprador. Lee `evento_id` desde `localStorage`. |
 | `pago.html` | Resumen, precio según evento y selección de método de pago. |
@@ -159,7 +160,7 @@ ORDER BY e.id;
 | 4 | I LOVE REGGAETON - STUFFA | 2026-09-19 | $4 | `hidden` | Su botón se llamaba “Reggaeton Life - Club Quimico”. |
 | 5 | LA MUBI DEL TERROR - STUFFA | 2026-10-24 | $5 | `closed` | Finalizado. |
 | 6 | LA MUBI PERREO LAND | 2026-11-14 | $3 | `closed` | Vocas, Valera. BD y tickets conservados. |
-| 7 | LA MUBI POOL NIGHT TRUJILLO | 2026-11-28 | $3 | `active` | Contador 116/700. |
+| 7 | LA MUBI POOL NIGHT TRUJILLO | 2026-11-28 | $3 | `info` | Contador 116/700. Venta online desactivada: modal “ENTRADAS DISPONIBLES SOLO EN PUERTA”. |
 | 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | 2026-12-12 | $5 | `active` | Contador 166/1500. Acento `coco`. |
 | 9 | TU ERES MALA - STUFFA | 2026-12-05 | $5 | `active` | Contador 150/700. Franja `PREVENTA FINALIZADA · 150 DE 150 ENTRADAS`. Acento `red`. |
 
@@ -386,6 +387,16 @@ Claves de `localStorage`:
 - `lamubi-evento-id`
 - `lamubi-form-data`
 - `lamubi-purchase`
+
+### Protección de URLs del carrito
+
+`assets/checkout-guard.js` controla el avance real del flujo con `sessionStorage`:
+
+- `event`: la landing seleccionó un evento.
+- `details`: `comprar.html` completó los datos.
+- `payment`: `pago.html` seleccionó el método.
+
+`comprar.html` exige `event`, `pago.html` exige `details` y `verificacion.html` exige `payment`. Si alguien entra directo o salta un paso, se redirige a `index.html#proximos-eventos`. La protección es del lado del navegador: suficiente para el MVP, pero no sustituye una validación de servidor.
 
 Regla crítica: si el evento no existe en `eventos`, el nombre y el precio pueden caer a valores por defecto y el ticket puede fallar. **Crear siempre la fila en Supabase antes de publicar la tarjeta.**
 
