@@ -3,7 +3,7 @@
 > **Lee este archivo completo antes de modificar el proyecto.**
 > Su objetivo es que una persona o un agente de IA pueda retomar el trabajo sin depender de la conversación original.
 
-**Última actualización:** 22 de noviembre de 2026.
+**Última actualización:** 30 de noviembre de 2026.
 
 ---
 
@@ -160,15 +160,15 @@ ORDER BY e.id;
 | 4 | I LOVE REGGAETON - STUFFA | 2026-09-19 | $4 | `hidden` | Su botón se llamaba “Reggaeton Life - Club Quimico”. |
 | 5 | LA MUBI DEL TERROR - STUFFA | 2026-10-24 | $5 | `closed` | Finalizado. |
 | 6 | LA MUBI PERREO LAND | 2026-11-14 | $3 | `closed` | Vocas, Valera. BD y tickets conservados. |
-| 7 | LA MUBI POOL NIGHT TRUJILLO | 2026-11-28 | $3 | `info` | Contador 116/700. Venta online desactivada: modal “ENTRADAS DISPONIBLES SOLO EN PUERTA”. |
 | 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | 2026-12-12 | $5 | `active` | Contador 166/1500. Acento `coco`. |
 | 9 | TU ERES MALA - STUFFA | 2026-12-05 | $6 | `active` | Contador 150/700. Franja `PREVENTA FINALIZADA · 150 DE 150 ENTRADAS`. Acento `red`. |
 
+> El evento 7 (Pool Night Trujillo) finalizó y fue eliminado del frontend público. Su fila y sus tickets se conservan en la base de datos para el admin.
+
 Orden visible actual de la landing:
 
-1. Pool Night Trujillo — 28 de noviembre.
-2. Tu Eres Mala — 5 de diciembre.
-3. Platinium Club · Coco Bar — 12 de diciembre.
+1. Tu Eres Mala — 5 de diciembre.
+2. Platinium Club · Coco Bar — 12 de diciembre.
 
 ---
 

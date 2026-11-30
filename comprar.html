@@ -529,7 +529,13 @@
         // Verificar si el evento está deshabilitado al cargar
         function checkEventDisabled() {
             const eventConfig = window.LAMUBI_EVENTS?.getById(eventoId);
-            const isBlocked = eventConfig && !window.LAMUBI_EVENTS.isPurchasable(eventoId);
+
+            if (!eventConfig) {
+                window.location.replace('index.html#proximos-eventos');
+                return true;
+            }
+
+            const isBlocked = !window.LAMUBI_EVENTS.isPurchasable(eventoId);
 
             if (isBlocked) {
                 const disabledText = window.LAMUBI_EVENTS.getDisabledText(eventoId);

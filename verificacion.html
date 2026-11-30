@@ -1351,7 +1351,13 @@
             const formData = JSON.parse(localStorage.getItem('lamubi-form-data'));
             const eventoId = formData?.eventoId || 1;
             const eventConfig = window.LAMUBI_EVENTS?.getById(eventoId);
-            const isBlocked = eventConfig && !window.LAMUBI_EVENTS.isPurchasable(eventoId);
+
+            if (!eventConfig) {
+                window.location.replace('index.html#proximos-eventos');
+                return true;
+            }
+
+            const isBlocked = !window.LAMUBI_EVENTS.isPurchasable(eventoId);
 
             if (isBlocked) {
                 const disabledText = window.LAMUBI_EVENTS.getDisabledText(eventoId);

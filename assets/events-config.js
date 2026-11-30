@@ -104,36 +104,6 @@
             }
         },
 
-        poolTrujillo: {
-            id: 7,
-            nombre: 'LA MUBI POOL NIGHT TRUJILLO',
-            fecha: '2026-11-28',
-            precioUsd: 3,
-            ui: {
-                mode: 'info',
-                featured: false,
-                dateLabel: 'SÁBADO 28 DE NOVIEMBRE · TRUJILLO',
-                buttonLabel: 'ENTRADAS SOLO EN PUERTA',
-                className: 'pool-trujillo-button',
-                infoText: 'ENTRADAS DISPONIBLES SOLO EN PUERTA',
-                countdownTarget: '2026-11-28T21:00:00-04:00',
-                counter: { vendidas: 116, disponibles: 700 },
-                card: {
-                    shortDate: '28 DE NOVIEMBRE',
-                    venue: '11:11 Good Vibes - Snack and Bar',
-                    city: 'Trujillo',
-                    priceLabel: '$3',
-                    badge: 'PREVENTA',
-                    accent: 'aqua',
-                    lineup: [
-                        { name: 'ABRAHAN' },
-                        { name: 'TROCO' },
-                        { name: 'YEIBEAT' }
-                    ]
-                }
-            }
-        },
-
         tuEresMala: {
             id: 9,
             nombre: 'TU ERES MALA - STUFFA',
@@ -231,7 +201,7 @@
 
         isPurchasable(id) {
             const event = byId.get(Number(id));
-            if (!event || !event.ui) return true; // Eventos no configurados mantienen el comportamiento legacy
+            if (!event || !event.ui) return false; // Solo los eventos configurados explícitamente se pueden comprar
             return event.ui.mode === 'active' || event.ui.mode === 'hidden';
         },
 

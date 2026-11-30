@@ -25,7 +25,7 @@ Documento operativo de los eventos configurados en la landing.
 
 ---
 
-## Evento 7 — LA MUBI POOL NIGHT TRUJILLO
+## Evento 7 — LA MUBI POOL NIGHT TRUJILLO (histórico)
 
 | Campo | Valor |
 |---|---|
@@ -37,12 +37,11 @@ Documento operativo de los eventos configurados en la landing.
 | Precio | $3 preventa |
 | Capacidad | 700 |
 | DJs | Abrahan, Troco y Yeibeat |
-| Estado | `info` (venta online desactivada) |
+| Estado | Histórico, eliminado del frontend público |
 
-- Countdown: `2026-11-28T21:00:00-04:00`.
-- Contador estático de marketing: `116 vendidas de 700 disponibles`.
-- Botón: `ENTRADAS SOLO EN PUERTA`.
-- Al hacer clic muestra el modal: `ENTRADAS DISPONIBLES SOLO EN PUERTA`.
+- La tarjeta ya no se muestra en la landing.
+- No se permite compra online desde un enlace viejo.
+- La fila del evento y sus tickets se conservan en la base de datos para el admin.
 - El ticket 1325, ya aprobado antes del cambio, conserva su monto original de $5.
 
 ---

@@ -2,7 +2,7 @@
 
 > Documento de referencia rápida para retomar el proyecto sin tener que reconstruir el contexto.
 > Para el procedimiento operativo completo, leer [`AGENTE-CONTEXTO.md`](./AGENTE-CONTEXTO.md).
-> Última actualización: 22 de noviembre de 2026.
+> Última actualización: 30 de noviembre de 2026.
 
 ---
 
@@ -213,17 +213,18 @@ Esto es aceptable para el MVP actual, pero debe corregirse antes de escalar.
 | 4 | I LOVE REGGAETON - STUFFA | `hidden` | No |
 | 5 | LA MUBI DEL TERROR - STUFFA | `closed` | No |
 | 6 | LA MUBI PERREO LAND | `closed` | No |
-| 7 | LA MUBI POOL NIGHT TRUJILLO | `info` | No |
 | 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | `active` | Sí |
 | 9 | TU ERES MALA - STUFFA | `active` | No |
+
+> El evento 7 (Pool Night Trujillo) ya no está configurado en el frontend. Su fila y sus tickets se conservan en la base de datos para el admin.
 
 Estado de los eventos nuevos:
 
 - **Evento 6 — LA MUBI PERREO LAND:** finalizó el sábado 14/11/2026 en Discoteca Vocas Bistro Bar, Valera. Se cambió a `closed` para ocultar su tarjeta y bloquear nuevas compras. Su configuración, su fila en `eventos` y sus tickets históricos se conservan.
-- **Evento 7 — LA MUBI POOL NIGHT TRUJILLO:** sábado 28/11/2026, 9:00 PM, 11:11 Good Vibes - Snack and Bar, Trujillo. Precio de preventa: **$3**. Capacidad: 700. DJs: Abrahan, Troco y Yeibeat. La venta online está desactivada: la tarjeta muestra “ENTRADAS SOLO EN PUERTA” y un modal indica que las entradas se venden únicamente en puerta. El ticket 1325, aprobado antes del cambio, conserva su monto original de $5.
+- **Evento 7 — LA MUBI POOL NIGHT TRUJILLO:** finalizó el sábado 28/11/2026 en 11:11 Good Vibes - Snack and Bar, Trujillo. Se eliminó del frontend público; su fila y sus tickets se conservan en la base de datos para consulta administrativa.
 - **Evento 8 — PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT:** sábado 12/12/2026, 7:00 PM, Platinium Club - Coco Bar, Maracaibo. Precio de preventa: **$5**. Capacidad: 1500. DJs: Troco, Diego Hazze, Touch y Roderick Potella. Tarjeta con acento visual amarillo/verde del logo Coco Bar.
 - **Evento 9 — TU ERES MALA - STUFFA:** sábado 05/12/2026, 9:00 PM, Stuffa - Av. 5 de Julio con Calle 77, Maracaibo. Precio general: **$6**. Capacidad: 700. Lineup: Valero (artista invitado), Diego Hazze, Royrf, Troco y Touch. Tarjeta con acento rojo/negro del flyer.
-- **Contadores de marketing:** Pool Night Trujillo muestra **116**, Tu Eres Mala **150** y Coco Bar **166** vendidas. Son valores estáticos de la landing y no reflejan necesariamente los tickets aprobados del admin. Tu Eres Mala también muestra la franja “PREVENTA FINALIZADA · 150 DE 150 ENTRADAS”. El contador de Perreo Land se conserva en la configuración, pero su tarjeta ya no se renderiza.
+- **Contadores de marketing:** Tu Eres Mala muestra **150** y Coco Bar **166** vendidas. Son valores estáticos de la landing y no reflejan necesariamente los tickets aprobados del admin. Tu Eres Mala también muestra la franja “PREVENTA FINALIZADA · 150 DE 150 ENTRADAS”. El contador de Perreo Land se conserva en la configuración, pero su tarjeta ya no se renderiza.
 
 Comportamiento actual de la landing:
 
