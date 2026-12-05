@@ -117,7 +117,7 @@
                 className: 'tu-eres-mala-button',
                 infoText: 'ENTRADAS DISPONIBLES PARA TU ERES MALA EN STUFFA',
                 countdownTarget: '2026-12-05T21:00:00-04:00',
-                counter: { vendidas: 509, disponibles: 700 },
+                counter: { vendidas: 572, disponibles: 700 },
                 card: {
                     shortDate: '05 DE DICIEMBRE',
                     eyebrow: 'MARACAIBO',
