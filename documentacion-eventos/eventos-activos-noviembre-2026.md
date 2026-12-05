@@ -56,12 +56,12 @@ Documento operativo de los eventos configurados en la landing.
 | Ciudad | Maracaibo |
 | Lugar | Stuffa - Av. 5 de Julio con Calle 77 |
 | Precio | $10 general |
-| Capacidad | 700 |
+| Capacidad | 800 |
 | Lineup | Valero (artista invitado), Diego Hazze, Royrf, Troco y Touch |
 | Estado | `info` (venta online desactivada) |
 
 - Countdown: `2026-12-05T21:00:00-04:00`.
-- Contador estático de marketing: `616 vendidas de 700 disponibles`.
+- Contador estático de marketing: `616 vendidas de 800 disponibles`.
 - Franja de preventa: `PREVENTA FINALIZADA · 150 DE 150 ENTRADAS`.
 - Botón: `ENTRADAS SOLO EN PUERTA`.
 - Al hacer clic muestra el modal: `ENTRADAS DISPONIBLES SOLO EN PUERTA`.
