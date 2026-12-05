@@ -117,7 +117,7 @@
                 className: 'tu-eres-mala-button',
                 infoText: 'ENTRADAS DISPONIBLES PARA TU ERES MALA EN STUFFA',
                 countdownTarget: '2026-12-05T21:00:00-04:00',
-                counter: { vendidas: 396, disponibles: 700 },
+                counter: { vendidas: 509, disponibles: 700 },
                 card: {
                     shortDate: '05 DE DICIEMBRE',
                     eyebrow: 'MARACAIBO',
@@ -155,7 +155,7 @@
                 className: 'coco-button',
                 infoText: 'ENTRADAS DISPONIBLES PARA LA MUBI POOL NIGHT EN PLATINIUM CLUB',
                 countdownTarget: '2026-12-12T19:00:00-04:00',
-                counter: { vendidas: 166, disponibles: 1500 },
+                counter: { vendidas: 178, disponibles: 1500 },
                 card: {
                     shortDate: '12 DE DICIEMBRE',
                     eyebrow: 'LA MUBI POOL NIGHT',
