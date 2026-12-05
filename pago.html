@@ -556,7 +556,10 @@
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="config.js"></script>
+    <script src="assets/events-config.js"></script>
     <script>
+        window.LAMUBI_CHECKOUT?.requirePurchasableEvent?.();
+
         let eventoId = 1; // Default: evento General
         let eventoNombre = 'LA MUBI EXPERIENCE'; // Default
         let eventoPrecio = 5.00; // Default

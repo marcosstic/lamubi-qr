@@ -132,10 +132,46 @@
         return true;
     }
 
+    function getStoredEventId() {
+        const rawFormData = safeGet(localStorage, 'lamubi-form-data');
+        if (rawFormData) {
+            try {
+                const formData = JSON.parse(rawFormData);
+                const id = Number(formData?.eventoId);
+                if (Number.isFinite(id) && id > 0) return id;
+            } catch (error) {
+                // Continuar con el resto de fuentes.
+            }
+        }
+
+        const state = readState();
+        if (state?.eventId) {
+            const id = Number(state.eventId);
+            if (Number.isFinite(id) && id > 0) return id;
+        }
+
+        const storedId = Number(safeGet(localStorage, 'lamubi-evento-id'));
+        return Number.isFinite(storedId) && storedId > 0 ? storedId : 0;
+    }
+
+    function requirePurchasableEvent(eventId) {
+        const id = Number(eventId ?? getStoredEventId());
+        if (!Number.isFinite(id) || id <= 0) return true;
+
+        const event = window.LAMUBI_EVENTS?.getById?.(id);
+        if (!event || !window.LAMUBI_EVENTS?.isPurchasable?.(id)) {
+            window.location.replace(REDIRECT_URL);
+            return false;
+        }
+
+        return true;
+    }
+
     window.LAMUBI_CHECKOUT = Object.freeze({
         start,
         advance,
         requireStep,
+        requirePurchasableEvent,
         getState: readState
     });
 

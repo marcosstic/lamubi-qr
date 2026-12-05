@@ -161,7 +161,7 @@ ORDER BY e.id;
 | 5 | LA MUBI DEL TERROR - STUFFA | 2026-10-24 | $5 | `closed` | Finalizado. |
 | 6 | LA MUBI PERREO LAND | 2026-11-14 | $3 | `closed` | Vocas, Valera. BD y tickets conservados. |
 | 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | 2026-12-12 | $5 | `active` | Contador 178/1500. Acento `coco`. |
-| 9 | TU ERES MALA - STUFFA | 2026-12-05 | $10 | `active` | Contador 572/700. Franja `PREVENTA FINALIZADA · 150 DE 150 ENTRADAS`. Acento `red`. |
+| 9 | TU ERES MALA - STUFFA | 2026-12-05 | $10 | `info` | Contador 572/700. Venta online desactivada: modal “ENTRADAS DISPONIBLES SOLO EN PUERTA”. Franja `PREVENTA FINALIZADA · 150 DE 150 ENTRADAS`. Acento `red`. |
 
 > El evento 7 (Pool Night Trujillo) finalizó y fue eliminado del frontend público. Su fila y sus tickets se conservan en la base de datos para el admin.
 

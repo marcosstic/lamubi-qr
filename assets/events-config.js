@@ -110,12 +110,12 @@
             fecha: '2026-12-05',
             precioUsd: 10,
             ui: {
-                mode: 'active',
+                mode: 'info',
                 featured: false,
                 dateLabel: 'SÁBADO 05 DE DICIEMBRE · MARACAIBO',
-                buttonLabel: 'COMPRAR ENTRADA - $10',
+                buttonLabel: 'ENTRADAS SOLO EN PUERTA',
                 className: 'tu-eres-mala-button',
-                infoText: 'ENTRADAS DISPONIBLES PARA TU ERES MALA EN STUFFA',
+                infoText: 'ENTRADAS DISPONIBLES SOLO EN PUERTA',
                 countdownTarget: '2026-12-05T21:00:00-04:00',
                 counter: { vendidas: 572, disponibles: 700 },
                 card: {
