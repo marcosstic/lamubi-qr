@@ -58,13 +58,13 @@ Documento operativo de los eventos configurados en la landing.
 | Precio | $10 general |
 | Capacidad | 800 |
 | Lineup | Valero (artista invitado), Diego Hazze, Royrf, Troco y Touch |
-| Estado | `info` (venta online desactivada) |
+| Estado | `closed` (evento finalizado, tarjeta oculta) |
 
 - Countdown: `2026-12-05T21:00:00-04:00`.
 - Contador estático de marketing: `616 vendidas de 800 disponibles`.
 - Franja de preventa: `PREVENTA FINALIZADA · 150 DE 150 ENTRADAS`.
-- Botón: `ENTRADAS SOLO EN PUERTA`.
-- Al hacer clic muestra el modal: `ENTRADAS DISPONIBLES SOLO EN PUERTA`.
+- Tarjeta: oculta en el frontend al estar en modo `closed`.
+- Compra online: bloqueada en `comprar.html`, `pago.html` y `verificacion.html`.
 - Acento visual: `red` (rojo/negro/blanco del flyer).
 - La migración `migrations/20261119_001_add_evento_tu_eres_mala.sql` debe ejecutarse **antes** de publicar la tarjeta.
 

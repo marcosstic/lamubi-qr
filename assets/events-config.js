@@ -110,7 +110,7 @@
             fecha: '2026-12-05',
             precioUsd: 10,
             ui: {
-                mode: 'info',
+                mode: 'closed', // Evento finalizado (05/12/2026). Tarjeta oculta y compra online bloqueada.
                 featured: false,
                 dateLabel: 'SÁBADO 05 DE DICIEMBRE · MARACAIBO',
                 buttonLabel: 'ENTRADAS SOLO EN PUERTA',
