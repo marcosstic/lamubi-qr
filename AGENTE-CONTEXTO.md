@@ -160,7 +160,7 @@ ORDER BY e.id;
 | 4 | I LOVE REGGAETON - STUFFA | 2026-09-19 | $4 | `hidden` | Su botón se llamaba “Reggaeton Life - Club Quimico”. |
 | 5 | LA MUBI DEL TERROR - STUFFA | 2026-10-24 | $5 | `closed` | Finalizado. |
 | 6 | LA MUBI PERREO LAND | 2026-11-14 | $3 | `closed` | Vocas, Valera. BD y tickets conservados. |
-| 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | 2026-12-12 | $5 | `active` | Contador 178/1500. Acento `coco`. |
+| 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | 2026-12-12 | $5 | `active` | Contador 210/1500. Acento `coco`. |
 | 9 | TU ERES MALA - STUFFA | 2026-12-05 | $10 | `closed` | Evento finalizado. Tarjeta oculta en el frontend y compra online bloqueada. Se conserva la configuración y la BD para respaldo. |
 
 > El evento 7 (Pool Night Trujillo) finalizó y fue eliminado del frontend público. Su fila y sus tickets se conservan en la base de datos para el admin.

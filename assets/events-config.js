@@ -155,7 +155,7 @@
                 className: 'coco-button',
                 infoText: 'ENTRADAS DISPONIBLES PARA LA MUBI POOL NIGHT EN PLATINIUM CLUB',
                 countdownTarget: '2026-12-12T19:00:00-04:00',
-                counter: { vendidas: 178, disponibles: 1500 },
+                counter: { vendidas: 210, disponibles: 1500 },
                 card: {
                     shortDate: '12 DE DICIEMBRE',
                     eyebrow: 'LA MUBI POOL NIGHT',

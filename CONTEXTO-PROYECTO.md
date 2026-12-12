@@ -224,7 +224,7 @@ Estado de los eventos nuevos:
 - **Evento 7 — LA MUBI POOL NIGHT TRUJILLO:** finalizó el sábado 28/11/2026 en 11:11 Good Vibes - Snack and Bar, Trujillo. Se eliminó del frontend público; su fila y sus tickets se conservan en la base de datos para consulta administrativa.
 - **Evento 8 — PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT:** sábado 12/12/2026, 7:00 PM, Platinium Club - Coco Bar, Maracaibo. Precio de preventa: **$5**. Capacidad: 1500. DJs: Troco, Diego Hazze, Touch y Roderick Potella. Tarjeta con acento visual amarillo/verde del logo Coco Bar.
 - **Evento 9 — TU ERES MALA - STUFFA:** sábado 05/12/2026, 9:00 PM, Stuffa - Av. 5 de Julio con Calle 77, Maracaibo. Precio general: **$10**. Capacidad: 800. Lineup: Valero (artista invitado), Diego Hazze, Royrf, Troco y Touch. Evento finalizado: la tarjeta está oculta en el frontend y la compra online está bloqueada. La configuración y los datos en la base de datos se conservan para respaldo.
-- **Contadores de marketing:** Tu Eres Mala muestra **616** (total real aprobado al último corte) y Coco Bar **178** vendidas. Tu Eres Mala también muestra la franja “PREVENTA FINALIZADA · 150 DE 150 ENTRADAS”. El contador de Perreo Land se conserva en la configuración, pero su tarjeta ya no se renderiza.
+- **Contadores de marketing:** Tu Eres Mala muestra **616** (total real aprobado al último corte) y Coco Bar **210** vendidas. Tu Eres Mala también muestra la franja “PREVENTA FINALIZADA · 150 DE 150 ENTRADAS”. El contador de Perreo Land se conserva en la configuración, pero su tarjeta ya no se renderiza.
 
 Comportamiento actual de la landing:
 

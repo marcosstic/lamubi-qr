@@ -85,7 +85,7 @@ Documento operativo de los eventos configurados en la landing.
 | Estado | `active` y `featured` |
 
 - Countdown: `2026-12-12T19:00:00-04:00`.
-- Contador estático de marketing: `178 vendidas de 1500 disponibles`.
+- Contador estático de marketing: `210 vendidas de 1500 disponibles`.
 - Botón: `COMPRAR ENTRADA - $5`.
 - Acento visual: `coco` (amarillo y verde del logo Coco Bar).
 - La migración `migrations/20261116_001_add_evento_coco_bar.sql` debe ejecutarse **antes** de publicar la tarjeta.
