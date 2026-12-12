@@ -82,11 +82,13 @@ Documento operativo de los eventos configurados en la landing.
 | Precio | $5 preventa |
 | Capacidad | 1500 |
 | DJs | Troco, Diego Hazze, Touch y Roderick Potella |
-| Estado | `active` y `featured` |
+| Estado | `info` (venta online desactivada) |
 
 - Countdown: `2026-12-12T19:00:00-04:00`.
 - Contador estático de marketing: `210 vendidas de 1500 disponibles`.
-- Botón: `COMPRAR ENTRADA - $5`.
+- Botón: `ENTRADAS SOLO EN PUERTA`.
+- Al hacer clic muestra el modal: `ENTRADAS DISPONIBLES SOLO EN PUERTA`.
+- Compra online: bloqueada en `comprar.html`, `pago.html` y `verificacion.html`.
 - Acento visual: `coco` (amarillo y verde del logo Coco Bar).
 - La migración `migrations/20261116_001_add_evento_coco_bar.sql` debe ejecutarse **antes** de publicar la tarjeta.
 - La migración `migrations/20261116_002_rename_evento_8.sql` actualiza el nombre del evento a `PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT`.

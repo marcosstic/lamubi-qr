@@ -148,12 +148,12 @@
             fecha: '2026-12-12',
             precioUsd: 5,
             ui: {
-                mode: 'active',
+                mode: 'info', // Venta online desactivada: entradas solo en puerta.
                 featured: true,
                 dateLabel: 'SÁBADO 12 DE DICIEMBRE · MARACAIBO',
-                buttonLabel: 'COMPRAR ENTRADA - $5',
+                buttonLabel: 'ENTRADAS SOLO EN PUERTA',
                 className: 'coco-button',
-                infoText: 'ENTRADAS DISPONIBLES PARA LA MUBI POOL NIGHT EN PLATINIUM CLUB',
+                infoText: 'ENTRADAS DISPONIBLES SOLO EN PUERTA',
                 countdownTarget: '2026-12-12T19:00:00-04:00',
                 counter: { vendidas: 210, disponibles: 1500 },
                 card: {
