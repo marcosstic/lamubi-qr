@@ -2,7 +2,7 @@
 // Para activar un evento: cambiar ui.mode a 'active' y ajustar dateLabel,
 // buttonLabel, countdownTarget y counter. No hace falta tocar HTML/CSS.
 // Campos opcionales de ui.card: eyebrow, title, venue, city, priceLabel,
-// badge, presale, accent (pink | aqua | coco | red) y lineup.
+// badge, presale, accent (pink | aqua | coco | red | garden) y lineup.
 
 (function () {
     'use strict';
@@ -142,14 +142,50 @@
             }
         },
 
+        ultimoAfter: {
+            id: 10,
+            nombre: 'TU ERES MALA - EL ÚLTIMO AFTER',
+            fecha: '2026-12-26',
+            precioUsd: 5,
+            ui: {
+                mode: 'active',
+                featured: true,
+                dateLabel: 'SÁBADO 26 DE DICIEMBRE · VALERA',
+                buttonLabel: 'COMPRAR ENTRADA - $5',
+                className: 'ultimo-after-button',
+                infoText: 'ENTRADAS DISPONIBLES PARA TU ERES MALA - EL ÚLTIMO AFTER',
+                countdownTarget: '2026-12-26T21:00:00-04:00',
+                counter: { vendidas: 44, disponibles: 800 },
+                card: {
+                    shortDate: '26 DE DICIEMBRE',
+                    eyebrow: 'TU ERES MALA · VALERA',
+                    title: 'EL ÚLTIMO AFTER',
+                    venue: 'The Garden',
+                    city: 'Valera',
+                    priceLabel: '$5',
+                    badge: 'ENTRADA GENERAL',
+                    presale: {
+                        label: 'PRIMERA PREVENTA',
+                        detail: '100 ENTRADAS'
+                    },
+                    accent: 'garden',
+                    lineup: [
+                        { name: 'DJ TROCO' },
+                        { name: 'DJ RONNY MÉRIDA' },
+                        { name: 'DJ CARLOS GARCÍA' }
+                    ]
+                }
+            }
+        },
+
         cocoBar: {
             id: 8,
             nombre: 'PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT',
             fecha: '2026-12-12',
             precioUsd: 5,
             ui: {
-                mode: 'info', // Venta online desactivada: entradas solo en puerta.
-                featured: true,
+                mode: 'closed', // Evento finalizado (12/12/2026). Tarjeta oculta; la BD y sus tickets se conservan.
+                featured: false,
                 dateLabel: 'SÁBADO 12 DE DICIEMBRE · MARACAIBO',
                 buttonLabel: 'ENTRADAS SOLO EN PUERTA',
                 className: 'coco-button',

@@ -82,16 +82,39 @@ Documento operativo de los eventos configurados en la landing.
 | Precio | $5 preventa |
 | Capacidad | 1500 |
 | DJs | Troco, Diego Hazze, Touch y Roderick Potella |
-| Estado | `info` (venta online desactivada) |
+| Estado | `closed` (evento finalizado, tarjeta oculta) |
 
 - Countdown: `2026-12-12T19:00:00-04:00`.
-- Contador estático de marketing: `210 vendidas de 1500 disponibles`.
-- Botón: `ENTRADAS SOLO EN PUERTA`.
-- Al hacer clic muestra el modal: `ENTRADAS DISPONIBLES SOLO EN PUERTA`.
+- Contador estático de marketing: `210 vendidas de 1500 disponibles` (no se renderiza).
 - Compra online: bloqueada en `comprar.html`, `pago.html` y `verificacion.html`.
 - Acento visual: `coco` (amarillo y verde del logo Coco Bar).
+- La fila en `eventos`, sus tickets y su configuración se conservan.
 - La migración `migrations/20261116_001_add_evento_coco_bar.sql` debe ejecutarse **antes** de publicar la tarjeta.
 - La migración `migrations/20261116_002_rename_evento_8.sql` actualiza el nombre del evento a `PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT`.
+
+---
+
+## Evento 10 — TU ERES MALA - EL ÚLTIMO AFTER
+
+| Campo | Valor |
+|---|---|
+| ID | 10 |
+| Fecha | Sábado 26/12/2026 |
+| Hora | 9:00 PM (America/Caracas, UTC-4) |
+| Ciudad | Valera |
+| Lugar | The Garden |
+| Precio | $5 |
+| Capacidad | 800 |
+| DJs | DJ Troco, DJ Ronny Mérida, DJ Carlos García |
+| Estado | `active` y `featured` |
+
+- Countdown: `2026-12-26T21:00:00-04:00`.
+- Contador estático de marketing: `44 vendidas de 800 disponibles`.
+- Primera preventa: `100 ENTRADAS` (aviso en la tarjeta; mismo precio de $5).
+- Botón: `COMPRAR ENTRADA - $5`.
+- Acento visual: `garden` (verde oscuro `#0B3D2E`, crema `#F3EFDF` y gris claro `#E4E5E6` del logo de The Garden).
+- La migración `migrations/20261215_001_add_evento_ultimo_after.sql` inserta la fila del evento 10 en Supabase.
+- Rollback: `migrations/20261215_001_rollback.sql` (solo si no hay tickets asociados).
 
 ---
 

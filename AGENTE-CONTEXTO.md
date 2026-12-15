@@ -31,7 +31,7 @@
 |---|---|
 | `assets/events-config.js` | Configuración modular de eventos: fechas, precios, textos, lineup, countdown y contadores. |
 | `assets/events-cards.js` | Renderiza las tarjetas activas, las ordena por fecha, crea countdowns y botones. |
-| `assets/events-cards.css` | Estilos de tarjetas y acentos visuales (`pink`, `aqua`, `coco`, `red`). |
+| `assets/events-cards.css` | Estilos de tarjetas y acentos visuales (`pink`, `aqua`, `coco`, `red`, `garden`). |
 | `assets/checkout-guard.js` | Protege el acceso directo a `comprar.html`, `pago.html` y `verificacion.html` mediante `sessionStorage`. |
 | `index.html` | Landing, lista fija de próximos eventos y precio mínimo. |
 | `comprar.html` | Formulario del comprador. Lee `evento_id` desde `localStorage`. |
@@ -107,7 +107,7 @@ Campos opcionales de `ui.card`:
 | `ui.mode` | Tarjeta visible | Compra directa | Uso |
 |---|---|---|---|
 | `active` | Sí | Sí | Evento en venta. |
-| `info` | No en tarjetas, pero puede mostrarse con modal | No directa | Evento informativo. |
+| `info` | Sí | No directa | Evento visible con modal informativo (venta en puerta). |
 | `hidden` | No | Sí | Oculto pero con acceso directo legacy. |
 | `closed` | No | No | Evento finalizado o ventas cerradas. |
 
@@ -160,15 +160,15 @@ ORDER BY e.id;
 | 4 | I LOVE REGGAETON - STUFFA | 2026-09-19 | $4 | `hidden` | Su botón se llamaba “Reggaeton Life - Club Quimico”. |
 | 5 | LA MUBI DEL TERROR - STUFFA | 2026-10-24 | $5 | `closed` | Finalizado. |
 | 6 | LA MUBI PERREO LAND | 2026-11-14 | $3 | `closed` | Vocas, Valera. BD y tickets conservados. |
-| 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | 2026-12-12 | $5 | `info` | Contador 210/1500. Venta online desactivada: modal “ENTRADAS DISPONIBLES SOLO EN PUERTA”. Acento `coco`. |
+| 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | 2026-12-12 | $5 | `closed` | Evento finalizado. Tarjeta oculta en el frontend y compra online bloqueada. Se conserva la configuración y la BD. |
 | 9 | TU ERES MALA - STUFFA | 2026-12-05 | $10 | `closed` | Evento finalizado. Tarjeta oculta en el frontend y compra online bloqueada. Se conserva la configuración y la BD para respaldo. |
+| 10 | TU ERES MALA - EL ÚLTIMO AFTER | 2026-12-26 | $5 | `active` | Contador 44/800. Primera preventa: 100 entradas. Acento `garden`. The Garden, Valera. |
 
 > El evento 7 (Pool Night Trujillo) finalizó y fue eliminado del frontend público. Su fila y sus tickets se conservan en la base de datos para el admin.
 
 Orden visible actual de la landing:
 
-1. Tu Eres Mala — 5 de diciembre.
-2. Platinium Club · Coco Bar — 12 de diciembre.
+1. Tu Eres Mala - El Último After — 26 de diciembre (The Garden, Valera).
 
 ---
 

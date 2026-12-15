@@ -213,8 +213,9 @@ Esto es aceptable para el MVP actual, pero debe corregirse antes de escalar.
 | 4 | I LOVE REGGAETON - STUFFA | `hidden` | No |
 | 5 | LA MUBI DEL TERROR - STUFFA | `closed` | No |
 | 6 | LA MUBI PERREO LAND | `closed` | No |
-| 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | `info` | Sí |
+| 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | `closed` | No |
 | 9 | TU ERES MALA - STUFFA | `closed` | No |
+| 10 | TU ERES MALA - EL ÚLTIMO AFTER | `active` | Sí |
 
 > El evento 7 (Pool Night Trujillo) ya no está configurado en el frontend. Su fila y sus tickets se conservan en la base de datos para el admin.
 
@@ -222,9 +223,10 @@ Estado de los eventos nuevos:
 
 - **Evento 6 — LA MUBI PERREO LAND:** finalizó el sábado 14/11/2026 en Discoteca Vocas Bistro Bar, Valera. Se cambió a `closed` para ocultar su tarjeta y bloquear nuevas compras. Su configuración, su fila en `eventos` y sus tickets históricos se conservan.
 - **Evento 7 — LA MUBI POOL NIGHT TRUJILLO:** finalizó el sábado 28/11/2026 en 11:11 Good Vibes - Snack and Bar, Trujillo. Se eliminó del frontend público; su fila y sus tickets se conservan en la base de datos para consulta administrativa.
-- **Evento 8 — PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT:** sábado 12/12/2026, 7:00 PM, Platinium Club - Coco Bar, Maracaibo. Precio de preventa: **$5**. Capacidad: 1500. DJs: Troco, Diego Hazze, Touch y Roderick Potella. Tarjeta con acento visual amarillo/verde del logo Coco Bar. La venta online está desactivada: la tarjeta muestra “ENTRADAS SOLO EN PUERTA” y un modal indica que las entradas se venden únicamente en puerta.
+- **Evento 8 — PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT:** sábado 12/12/2026, 7:00 PM, Platinium Club - Coco Bar, Maracaibo. Precio: **$5**. Capacidad: 1500. Evento finalizado: la tarjeta está oculta en el frontend y la compra online está bloqueada. Su configuración, su fila en `eventos` y sus tickets se conservan.
 - **Evento 9 — TU ERES MALA - STUFFA:** sábado 05/12/2026, 9:00 PM, Stuffa - Av. 5 de Julio con Calle 77, Maracaibo. Precio general: **$10**. Capacidad: 800. Lineup: Valero (artista invitado), Diego Hazze, Royrf, Troco y Touch. Evento finalizado: la tarjeta está oculta en el frontend y la compra online está bloqueada. La configuración y los datos en la base de datos se conservan para respaldo.
-- **Contadores de marketing:** Tu Eres Mala muestra **616** (total real aprobado al último corte) y Coco Bar **210** vendidas. Tu Eres Mala también muestra la franja “PREVENTA FINALIZADA · 150 DE 150 ENTRADAS”. El contador de Perreo Land se conserva en la configuración, pero su tarjeta ya no se renderiza.
+- **Evento 10 — TU ERES MALA - EL ÚLTIMO AFTER:** sábado 26/12/2026, 9:00 PM, The Garden, Valera. Precio: **$5**. Capacidad: 800. Primera preventa: 100 entradas (aviso en la tarjeta). Lineup: DJ Troco, DJ Ronny Mérida y DJ Carlos García. Tarjeta con acento `garden` (verde oscuro y crema del logo de The Garden). Contador estático: **44 vendidas de 800 disponibles**.
+- **Contadores de marketing:** El contador de Coco Bar se conserva en la configuración (210/1500), pero su tarjeta ya no se renderiza. Tu Eres Mala - Stuffa (616/800) también se conserva sin renderizarse. El contador visible actual es el del evento 10: 44/800.
 
 Comportamiento actual de la landing:
 
