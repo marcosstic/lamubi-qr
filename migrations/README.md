@@ -37,6 +37,8 @@ Esta carpeta contiene los cambios de base de datos del proyecto.
 | `20261205_001_rollback.sql` | Restaura el precio del evento 9 a $6. |
 | `20261215_001_add_evento_ultimo_after.sql` | Inserta el evento 10: Tu Eres Mala - El Último After (26/12/2026, The Garden, Valera). |
 | `20261215_001_rollback.sql` | Revierte solo el evento 10, únicamente si no tiene tickets. |
+| `20261215_002_update_evento_10_precio.sql` | Cambia el precio del evento 10 de $5 a $6. |
+| `20261215_002_rollback.sql` | Restaura el precio del evento 10 a $5. |
 | `consultar-contadores-eventos.sql` | Consulta de solo lectura para actualizar los contadores estáticos. |
 
 ## Cómo ejecutar
@@ -60,6 +62,7 @@ Esta carpeta contiene los cambios de base de datos del proyecto.
 15. La migración `20261128_001_update_evento_9_precio.sql` registra el cambio de precio a $6. Ya fue aplicado manualmente; ejecutarla de nuevo es idempotente.
 16. La migración `20261205_001_update_evento_9_precio.sql` registra el cambio de precio a $10. Ya fue aplicado; ejecutarla de nuevo es idempotente.
 17. La migración `20261215_001_add_evento_ultimo_after.sql` inserta el evento 10. Ya fue aplicada; ejecutarla de nuevo es idempotente.
+18. La migración `20261215_002_update_evento_10_precio.sql` registra el cambio de precio del evento 10 a $6. Ya fue aplicada; ejecutarla de nuevo es idempotente.
 
 > Las migraciones 003 y 004 son obligatorias antes de desplegar el frontend nuevo. Si el frontend se publica sin ellas, la confirmación y los validadores fallarán al buscar `qr_token` o `public_code`.
 
@@ -84,6 +87,7 @@ Solo si es necesario:
 7. Para restaurar el precio anterior del evento 9, ejecutar `20261128_001_rollback.sql`.
 8. Para volver del precio $10 al precio $6, ejecutar `20261205_001_rollback.sql`.
 9. Para el evento 10, ejecutar `20261215_001_rollback.sql`. También se detendrá si ya tiene tickets.
+10. Para volver del precio $6 al precio $5 del evento 10, ejecutar `20261215_002_rollback.sql`.
 
 ## Contadores estáticos
 
