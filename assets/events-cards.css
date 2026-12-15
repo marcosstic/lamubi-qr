@@ -432,6 +432,48 @@
     font-weight: 500;
 }
 
+/* Artista invitado */
+.event-card-guest {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    padding: 0.75rem 0.95rem;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-left: 3px solid var(--card-accent);
+    background: linear-gradient(90deg, var(--card-accent-soft), rgba(0, 0, 0, 0.35));
+}
+
+.event-card-guest-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.62rem;
+    font-weight: 900;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--card-accent);
+    opacity: 0.9;
+}
+
+.event-card-guest-label::before {
+    content: '★';
+    font-size: 0.78rem;
+    line-height: 1;
+    color: var(--card-accent);
+}
+
+.event-card-guest-name {
+    font-size: 1.2rem;
+    font-weight: 900;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--white);
+    text-shadow: 0 0 18px var(--card-accent-soft);
+}
+
 .event-card-location svg {
     flex: 0 0 auto;
     width: 16px;

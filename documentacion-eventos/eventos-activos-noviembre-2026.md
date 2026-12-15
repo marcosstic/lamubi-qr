@@ -106,11 +106,13 @@ Documento operativo de los eventos configurados en la landing.
 | Precio | $6 |
 | Capacidad | 800 |
 | DJs | DJ Troco, DJ Ronny Mérida, DJ Carlos García |
+| Artista invitado | Valero |
 | Estado | `active` y `featured` |
 
 - Countdown: `2026-12-26T21:00:00-04:00`.
 - Contador estático de marketing: `44 vendidas de 800 disponibles`.
 - Primera preventa: `100 ENTRADAS` (aviso en la tarjeta; mismo precio de $6).
+- Artista invitado destacado debajo del título: `ARTISTA INVITADO · VALERO` (campo `ui.card.guest`).
 - Botón: `COMPRAR ENTRADA - $6`.
 - Acento visual: `garden` (verde oscuro `#0B3D2E`, crema `#F3EFDF` y gris claro `#E4E5E6` del logo de The Garden).
 - La migración `migrations/20261215_001_add_evento_ultimo_after.sql` inserta la fila del evento 10 en Supabase.

@@ -381,6 +381,23 @@
         title.textContent = event.ui?.card?.title || event.nombre || 'EVENTO LA MUBI';
         heading.appendChild(title);
 
+        const guest = event.ui?.card?.guest;
+        let guestBlock = null;
+        if (guest && guest.name) {
+            guestBlock = document.createElement('div');
+            guestBlock.className = 'event-card-guest';
+
+            const guestLabel = document.createElement('span');
+            guestLabel.className = 'event-card-guest-label';
+            guestLabel.textContent = guest.label || 'ARTISTA INVITADO';
+
+            const guestName = document.createElement('strong');
+            guestName.className = 'event-card-guest-name';
+            guestName.textContent = guest.name;
+
+            guestBlock.append(guestLabel, guestName);
+        }
+
         const location = document.createElement('p');
         location.className = 'event-card-location';
         location.appendChild(createLocationIcon());
@@ -485,7 +502,9 @@
 
         const cardChildren = [top];
         if (presaleBanner) cardChildren.push(presaleBanner);
-        cardChildren.push(heading, location, lineupBlock, countdown, counter.wrapper, footer);
+        cardChildren.push(heading);
+        if (guestBlock) cardChildren.push(guestBlock);
+        cardChildren.push(location, lineupBlock, countdown, counter.wrapper, footer);
         card.append(...cardChildren);
 
         setupTilt(card);
