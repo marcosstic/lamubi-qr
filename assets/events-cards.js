@@ -500,11 +500,14 @@
 
         footer.append(priceRow, button, soldOutNote);
 
+        const showCounter = event.ui?.card?.hideCounter !== true;
         const cardChildren = [top];
         if (presaleBanner) cardChildren.push(presaleBanner);
         cardChildren.push(heading);
         if (guestBlock) cardChildren.push(guestBlock);
-        cardChildren.push(location, lineupBlock, countdown, counter.wrapper, footer);
+        cardChildren.push(location, lineupBlock, countdown);
+        if (showCounter) cardChildren.push(counter.wrapper);
+        cardChildren.push(footer);
         card.append(...cardChildren);
 
         setupTilt(card);

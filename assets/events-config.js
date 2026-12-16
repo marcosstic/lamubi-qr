@@ -164,13 +164,10 @@
                     city: 'Valera',
                     priceLabel: '$6',
                     badge: 'ENTRADA GENERAL',
+                    hideCounter: true,
                     guest: {
                         label: 'ARTISTA INVITADO',
                         name: 'VALERO'
-                    },
-                    presale: {
-                        label: 'PRIMERA PREVENTA',
-                        detail: '100 ENTRADAS'
                     },
                     accent: 'garden',
                     lineup: [
