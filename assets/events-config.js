@@ -169,6 +169,9 @@
                         label: 'ARTISTA INVITADO',
                         name: 'VALERO'
                     },
+                    presale: {
+                        label: 'SEGUNDA PREVENTA'
+                    },
                     accent: 'garden',
                     lineup: [
                         { name: 'DJ TROCO' },

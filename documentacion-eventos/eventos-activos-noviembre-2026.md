@@ -111,7 +111,7 @@ Documento operativo de los eventos configurados en la landing.
 
 - Countdown: `2026-12-26T21:00:00-04:00`.
 - Contador estático de marketing: `44 vendidas de 800 disponibles` (oculto en la tarjeta con `hideCounter: true`).
-- Primera preventa: `100 ENTRADAS` (franja no renderizada al no definir `presale`).
+- Primera preventa: `100 ENTRADAS` (histórico). Franja visible actual: `SEGUNDA PREVENTA` (sin cantidad).
 - Artista invitado destacado debajo del título: `ARTISTA INVITADO · VALERO` (campo `ui.card.guest`).
 - Botón: `COMPRAR ENTRADA - $8`.
 - Acento visual: `garden` (verde oscuro `#0B3D2E`, crema `#F3EFDF` y gris claro `#E4E5E6` del logo de The Garden).

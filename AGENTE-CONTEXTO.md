@@ -164,7 +164,7 @@ ORDER BY e.id;
 | 6 | LA MUBI PERREO LAND | 2026-11-14 | $3 | `closed` | Vocas, Valera. BD y tickets conservados. |
 | 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | 2026-12-12 | $5 | `closed` | Evento finalizado. Tarjeta oculta en el frontend y compra online bloqueada. Se conserva la configuración y la BD. |
 | 9 | TU ERES MALA - STUFFA | 2026-12-05 | $10 | `closed` | Evento finalizado. Tarjeta oculta en el frontend y compra online bloqueada. Se conserva la configuración y la BD para respaldo. |
-| 10 | TU ERES MALA - EL ÚLTIMO AFTER | 2026-12-26 | $8 | `active` | Contador 44/800 (oculto en tarjeta). Primera preventa: 100 entradas (franja oculta). Artista invitado: Valero. Acento `garden`. The Garden, Valera. |
+| 10 | TU ERES MALA - EL ÚLTIMO AFTER | 2026-12-26 | $8 | `active` | Contador 44/800 (oculto en tarjeta). Franja `SEGUNDA PREVENTA` (sin cantidad). Artista invitado: Valero. Acento `garden`. The Garden, Valera. |
 
 > El evento 7 (Pool Night Trujillo) finalizó y fue eliminado del frontend público. Su fila y sus tickets se conservan en la base de datos para el admin.
 

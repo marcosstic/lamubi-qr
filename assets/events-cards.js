@@ -358,11 +358,15 @@
             presaleLabel.className = 'event-card-presale-label';
             presaleLabel.textContent = presale.label || 'PREVENTA FINALIZADA';
 
-            const presaleDetail = document.createElement('span');
-            presaleDetail.className = 'event-card-presale-detail';
-            presaleDetail.textContent = presale.detail || '';
+            presaleBanner.appendChild(presaleLabel);
 
-            presaleBanner.append(presaleLabel, presaleDetail);
+            if (presale.detail) {
+                const presaleDetail = document.createElement('span');
+                presaleDetail.className = 'event-card-presale-detail';
+                presaleDetail.textContent = presale.detail;
+
+                presaleBanner.appendChild(presaleDetail);
+            }
         }
 
         const heading = document.createElement('div');
