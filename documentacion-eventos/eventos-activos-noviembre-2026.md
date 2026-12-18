@@ -103,7 +103,7 @@ Documento operativo de los eventos configurados en la landing.
 | Hora | 9:00 PM (America/Caracas, UTC-4) |
 | Ciudad | Valera |
 | Lugar | The Garden |
-| Precio | $6 |
+| Precio | $8 |
 | Capacidad | 800 |
 | DJs | DJ Troco, DJ Ronny Mérida, DJ Carlos García |
 | Artista invitado | Valero |
@@ -113,7 +113,7 @@ Documento operativo de los eventos configurados en la landing.
 - Contador estático de marketing: `44 vendidas de 800 disponibles` (oculto en la tarjeta con `hideCounter: true`).
 - Primera preventa: `100 ENTRADAS` (franja no renderizada al no definir `presale`).
 - Artista invitado destacado debajo del título: `ARTISTA INVITADO · VALERO` (campo `ui.card.guest`).
-- Botón: `COMPRAR ENTRADA - $6`.
+- Botón: `COMPRAR ENTRADA - $8`.
 - Acento visual: `garden` (verde oscuro `#0B3D2E`, crema `#F3EFDF` y gris claro `#E4E5E6` del logo de The Garden).
 - La migración `migrations/20261215_001_add_evento_ultimo_after.sql` inserta la fila del evento 10 en Supabase.
 - Rollback: `migrations/20261215_001_rollback.sql` (solo si no hay tickets asociados).

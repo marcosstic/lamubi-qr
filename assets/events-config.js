@@ -146,12 +146,12 @@
             id: 10,
             nombre: 'TU ERES MALA - EL ÚLTIMO AFTER',
             fecha: '2026-12-26',
-            precioUsd: 6,
+            precioUsd: 8,
             ui: {
                 mode: 'active',
                 featured: true,
                 dateLabel: 'SÁBADO 26 DE DICIEMBRE · VALERA',
-                buttonLabel: 'COMPRAR ENTRADA - $6',
+                buttonLabel: 'COMPRAR ENTRADA - $8',
                 className: 'ultimo-after-button',
                 infoText: 'ENTRADAS DISPONIBLES PARA TU ERES MALA - EL ÚLTIMO AFTER',
                 countdownTarget: '2026-12-26T21:00:00-04:00',
@@ -162,7 +162,7 @@
                     title: 'EL ÚLTIMO AFTER',
                     venue: 'The Garden',
                     city: 'Valera',
-                    priceLabel: '$6',
+                    priceLabel: '$8',
                     badge: 'ENTRADA GENERAL',
                     hideCounter: true,
                     guest: {
