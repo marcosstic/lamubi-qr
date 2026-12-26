@@ -148,12 +148,12 @@
             fecha: '2026-12-26',
             precioUsd: 10,
             ui: {
-                mode: 'active',
+                mode: 'info', // Venta pausada temporalmente. Cambiar a 'active' para reactivar.
                 featured: true,
                 dateLabel: 'SÁBADO 26 DE DICIEMBRE · VALERA',
-                buttonLabel: 'COMPRAR ENTRADA - $10',
+                buttonLabel: 'VENTA TEMPORALMENTE PAUSADA',
                 className: 'ultimo-after-button',
-                infoText: 'ENTRADAS DISPONIBLES PARA TU ERES MALA - EL ÚLTIMO AFTER',
+                infoText: 'ENTRADAS NO DISPONIBLES EN ESTE MOMENTO · WEB EN MANTENIMIENTO · VOLVEMOS PRONTO',
                 countdownTarget: '2026-12-26T21:00:00-04:00',
                 counter: { vendidas: 44, disponibles: 800 },
                 card: {

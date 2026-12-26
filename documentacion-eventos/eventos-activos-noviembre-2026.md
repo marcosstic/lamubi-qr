@@ -107,13 +107,16 @@ Documento operativo de los eventos configurados en la landing.
 | Capacidad | 800 |
 | DJs | DJ Troco, DJ Ronny Mérida, DJ Carlos García |
 | Artista invitado | Valero |
-| Estado | `active` y `featured` |
+| Estado | `info` y `featured` (venta pausada temporalmente) |
 
 - Countdown: `2026-12-26T21:00:00-04:00`.
 - Contador estático de marketing: `44 vendidas de 800 disponibles` (oculto en la tarjeta con `hideCounter: true`).
 - Primera preventa: `100 ENTRADAS` (histórico). Franja visible actual: `SEGUNDA PREVENTA` (sin cantidad).
 - Artista invitado destacado debajo del título: `ARTISTA INVITADO · VALERO` (campo `ui.card.guest`).
-- Botón: `COMPRAR ENTRADA - $10`.
+- Botón: `VENTA TEMPORALMENTE PAUSADA`.
+- Modal al hacer clic: `ENTRADAS NO DISPONIBLES EN ESTE MOMENTO · WEB EN MANTENIMIENTO · VOLVEMOS PRONTO`.
+- Flujo de compra bloqueado en `comprar.html`, `pago.html` y `verificacion.html` mientras esté en modo `info`.
+- Reactivación temporal: cambiar `ui.mode` a `'active'` y `ui.buttonLabel` a `COMPRAR ENTRADA - $10`; no requiere cambios en base de datos ni en el checkout.
 - Acento visual: `garden` (verde oscuro `#0B3D2E`, crema `#F3EFDF` y gris claro `#E4E5E6` del logo de The Garden).
 - La migración `migrations/20261215_001_add_evento_ultimo_after.sql` inserta la fila del evento 10 en Supabase.
 - Rollback: `migrations/20261215_001_rollback.sql` (solo si no hay tickets asociados).
