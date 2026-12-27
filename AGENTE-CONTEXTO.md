@@ -164,7 +164,7 @@ ORDER BY e.id;
 | 6 | LA MUBI PERREO LAND | 2026-11-14 | $3 | `closed` | Vocas, Valera. BD y tickets conservados. |
 | 8 | PLATINIUM CLUB · COCO BAR - LA MUBI POOL NIGHT | 2026-12-12 | $5 | `closed` | Evento finalizado. Tarjeta oculta en el frontend y compra online bloqueada. Se conserva la configuración y la BD. |
 | 9 | TU ERES MALA - STUFFA | 2026-12-05 | $10 | `closed` | Evento finalizado. Tarjeta oculta en el frontend y compra online bloqueada. Se conserva la configuración y la BD para respaldo. |
-| 10 | TU ERES MALA - EL ÚLTIMO AFTER | 2026-12-26 | $10 | `info` | Venta pausada temporalmente: botón `VENTA TEMPORALMENTE PAUSADA` y modal de mantenimiento; flujo de compra bloqueado. Contador 44/800 (oculto en tarjeta). Franja `SEGUNDA PREVENTA` (sin cantidad). Artista invitado: Valero. Acento `garden`. The Garden, Valera. Reactivar: `mode: 'active'` y `buttonLabel: 'COMPRAR ENTRADA - $10'`. |
+| 10 | TU ERES MALA - EL ÚLTIMO AFTER | 2026-12-26 | $10 | `closed` | Evento finalizado (26/12/2026). Tarjeta oculta en frontend y compra online bloqueada. Se conserva la configuración y toda la BD (incluidos 31 tickets de cortesía y 1 de prueba). Contador 44/800 (oculto en tarjeta). Franja `SEGUNDA PREVENTA` (sin cantidad). Artista invitado: Valero. Acento `garden`. The Garden, Valera. Reactivar: `mode: 'active'`, `featured: true` y `buttonLabel: 'COMPRAR ENTRADA - $10'`. |
 
 > El evento 7 (Pool Night Trujillo) finalizó y fue eliminado del frontend público. Su fila y sus tickets se conservan en la base de datos para el admin.
 

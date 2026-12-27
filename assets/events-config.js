@@ -148,8 +148,8 @@
             fecha: '2026-12-26',
             precioUsd: 10,
             ui: {
-                mode: 'info', // Venta pausada temporalmente. Cambiar a 'active' para reactivar.
-                featured: true,
+                mode: 'closed', // Evento finalizado (26/12/2026). Tarjeta oculta y compra bloqueada; la BD y los tickets se conservan.
+                featured: false,
                 dateLabel: 'SÁBADO 26 DE DICIEMBRE · VALERA',
                 buttonLabel: 'VENTA TEMPORALMENTE PAUSADA',
                 className: 'ultimo-after-button',
